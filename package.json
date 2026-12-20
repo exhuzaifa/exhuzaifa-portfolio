@@ -6,7 +6,7 @@
   "description": "Huzaifa Malik (exhuzaifa) — AI Software Engineer 3D Portfolio",
   "repository": {
     "type": "git",
-    "url": "https://github.com/exhuzaifa/exhuzaifa"
+    "url": "https://github.com/exhuzaifa/exhuzaifa-portfolio"
   },
   "scripts": {
     "dev": "vite --host --port 5173",
