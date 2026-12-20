@@ -38,7 +38,7 @@ A high-performance **3D interactive developer portfolio** featuring scroll-scrub
 
 ```bash
 # Clone the repository
-git clone https://github.com/exhuzaifa/exhuzaifa.git
+git clone https://github.com/exhuzaifa/exhuzaifa-portfolio.git
 cd exhuzaifa
 
 # Install dependencies
