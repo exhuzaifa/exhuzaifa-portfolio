@@ -14,7 +14,7 @@ export const PERSONAL_INFO = {
   location: "Lahore, Pakistan",
   email: "exhuzaifa@gmail.com",
   phone: "+92-326-8282-409",
-  github: "https://github.com/Techsynx",
+  github: "https://github.com/exhuzaifa",
   linkedin: "https://www.linkedin.com/in/exhuzaifa",
 };
 
@@ -145,7 +145,7 @@ export const PROJECTS = [
     desc: "Self-hostable agentic AI platform orchestrating 12 automation workflows for 5 SME clients. Employs RAG retrieval over Pinecone with GPT-4o reasoning, slashing manual client operations by 60%.",
     tags: ["n8n", "LangGraph", "LangChain", "Pinecone", "FastAPI", "GPT-4o"],
     live: "https://exhuzaifa.vercel.app",
-    repo: "https://github.com/Techsynx",
+    repo: "https://github.com/exhuzaifa",
   },
   {
     id: 2,
@@ -155,7 +155,7 @@ export const PROJECTS = [
     desc: "End-to-end MLOps pipeline for bank customer churn prediction reaching 91% accuracy. Containerized with Docker and FastAPI, featuring a live SHAP explainability dashboard and automated retraining on data drift.",
     tags: ["XGBoost", "FastAPI", "Docker", "SHAP", "Evidently AI", "CI/CD"],
     live: "https://exhuzaifa.vercel.app",
-    repo: "https://github.com/Techsynx",
+    repo: "https://github.com/exhuzaifa",
   },
   {
     id: 3,
@@ -165,7 +165,7 @@ export const PROJECTS = [
     desc: "On-chain analytics platform querying Ethereum and Polygon via Web3.py and The Graph. Uses an Isolation Forest ML model to detect suspicious wallet activity and rug-pulls at 87% precision with Telegram alerts.",
     tags: ["Web3.py", "Solidity", "Isolation Forest", "Telegram Bot", "The Graph"],
     live: "https://exhuzaifa.vercel.app",
-    repo: "https://github.com/Techsynx",
+    repo: "https://github.com/exhuzaifa",
   },
   {
     id: 4,
@@ -175,7 +175,7 @@ export const PROJECTS = [
     desc: "Transformer-based NLP classifier detecting AI-generated text at 89%+ accuracy. Deployed as a public REST API handling 500+ daily requests with sub-200ms latency via ONNX model optimization.",
     tags: ["Transformers", "FastAPI", "ONNX", "Hugging Face", "NLP"],
     live: "https://exhuzaifa.vercel.app",
-    repo: "https://github.com/Techsynx",
+    repo: "https://github.com/exhuzaifa",
   },
   {
     id: 5,
@@ -185,7 +185,7 @@ export const PROJECTS = [
     desc: "Officially recognized by the National Aeronautics and Space Administration (NASA) for discovering and responsibly reporting a Severe (P1) security vulnerability through their Vulnerability Disclosure Program.",
     tags: ["NASA VDP", "Bugcrowd", "P1 Severity", "Ethical Hacking", "Recognition"],
     live: "https://exhuzaifa.vercel.app",
-    repo: "https://github.com/Techsynx",
+    repo: "https://github.com/exhuzaifa",
   },
 ];
 
@@ -283,8 +283,8 @@ export const contactData = {
   phone: "+92-326-8282-409",
   phoneDisplay: "+92-326-8282-409",
   location: "Lahore, Pakistan",
-  github: "https://github.com/Techsynx",
-  githubDisplay: "github.com/Techsynx",
+  github: "https://github.com/exhuzaifa",
+  githubDisplay: "github.com/exhuzaifa",
   linkedin: "https://www.linkedin.com/in/exhuzaifa",
   linkedinDisplay: "linkedin.com/in/exhuzaifa",
   topics: [
@@ -303,7 +303,7 @@ export const FOOTER_BRAND = {
 export const SOCIAL_LINKS = [
   {
     name: "GitHub",
-    href: "https://github.com/Techsynx",
+    href: "https://github.com/exhuzaifa",
     icon: "github",
     accent: "#ff6a3d",
     isMailto: false,

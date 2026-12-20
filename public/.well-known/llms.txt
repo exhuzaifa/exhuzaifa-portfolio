@@ -5,7 +5,7 @@
 
 ## Core Links
 - [Portfolio & Canonical Website](https://exhuzaifa.vercel.app/): Official portfolio, live interactive 3D demos, and contact portal.
-- [GitHub Profile](https://github.com/Techsynx): Open-source repositories, AI agents, MLOps pipelines, and full-stack code.
+- [GitHub Profile](https://github.com/exhuzaifa): Open-source repositories, AI agents, MLOps pipelines, and full-stack code.
 - [LinkedIn Profile](https://www.linkedin.com/in/huzaifa-malikk): Professional network, endorsements, and career history.
 - [Security Policy & NASA VDP Acknowledgment](https://exhuzaifa.vercel.app/security): Official security posture, responsible disclosure policy, and NASA VDP details.
 - [Privacy Policy](https://exhuzaifa.vercel.app/privacy-policy): Transparent data processing notice.

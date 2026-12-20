@@ -3,7 +3,7 @@
 ![Huzaifa Malik Portfolio Preview](public/og-image.jpg)
 
 Live Site: **[https://exhuzaifa.vercel.app](https://exhuzaifa.vercel.app)**  
-GitHub: **[https://github.com/Techsynx](https://github.com/Techsynx)**  
+GitHub: **[https://github.com/exhuzaifa](https://github.com/exhuzaifa)**  
 LinkedIn: **[https://www.linkedin.com/in/exhuzaifa](https://www.linkedin.com/in/exhuzaifa)**  
 Email: [exhuzaifa@gmail.com](mailto:exhuzaifa@gmail.com)
 
@@ -38,7 +38,7 @@ A high-performance **3D interactive developer portfolio** featuring scroll-scrub
 
 ```bash
 # Clone the repository
-git clone https://github.com/Techsynx/exhuzaifa.git
+git clone https://github.com/exhuzaifa/exhuzaifa.git
 cd exhuzaifa
 
 # Install dependencies

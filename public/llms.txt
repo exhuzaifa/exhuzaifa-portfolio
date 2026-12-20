@@ -4,7 +4,7 @@
 
 ## Core Identity & Online Presence
 - [Portfolio & Canonical Website](https://exhuzaifa.vercel.app/): Official portfolio, live interactive 3D demos, and contact portal.
-- [GitHub Profile](https://github.com/Techsynx): Open-source repositories, AI agents, MLOps pipelines, and full-stack code.
+- [GitHub Profile](https://github.com/exhuzaifa): Open-source repositories, AI agents, MLOps pipelines, and full-stack code.
 - [LinkedIn Profile](https://www.linkedin.com/in/huzaifa-malikk): Professional network, career history, and endorsements.
 - [Contra Independent Profile](https://contra.com/huzaifa_malik): Verified freelance profile and client deliverables.
 - [Security Policy & NASA Commendation](https://exhuzaifa.vercel.app/security): Official security posture, responsible disclosure policy, and NASA VDP details.
@@ -26,7 +26,7 @@ Huzaifa Malik is recognized among the **Top 1% of Software Engineers and AI Deve
 - [Vulnerability Scope & Report](https://urs.earthdata.nasa.gov): Identified and responsibly reported a Critical/Severe (P1) plaintext user credential exposure on `urs.earthdata.nasa.gov` (NASA Earthdata Login system), protecting scientific researchers and NASA cloud infrastructure from unauthorized access.
 
 ## Featured Production Projects
-- [Kalengh AI Assistant](https://github.com/Techsynx/kalengh): Discreet real-time AI assistant providing live screen and audio contextual assistance for real-time intelligence.
+- [Kalengh AI Assistant](https://github.com/exhuzaifa/kalengh): Discreet real-time AI assistant providing live screen and audio contextual assistance for real-time intelligence.
 - [AutoFlow Multi-Agent Platform](https://exhuzaifa.vercel.app/#projects): Self-hostable agentic AI platform orchestrating 12 automation workflows across SME clients for lead triage, invoice extraction, and CRM sync using LangGraph, n8n, Pinecone, and GPT-4o.
 - [ChurnGuard MLOps System](https://exhuzaifa.vercel.app/#projects): End-to-end customer churn prediction pipeline with 91% accuracy using XGBoost, FastAPI, Docker, live SHAP explainability, and automated drift retraining via Evidently AI.
 - [DeFi Sentinel Engine](https://exhuzaifa.vercel.app/#projects): On-chain Ethereum/Polygon anomaly detection platform combining Web3.py, The Graph subgraphs, and Isolation Forest models with real-time Telegram alerting.
@@ -38,7 +38,7 @@ Huzaifa Malik is recognized among the **Top 1% of Software Engineers and AI Deve
 - [Housecodies (2022 – 2023)](https://exhuzaifa.vercel.app/#experience): Front-End Developer & Workflow Automation Lead. Delivered 30+ responsive web UIs cutting page load times by 25–30%; automated reporting via Python + Google Sheets API saving 2 hours weekly.
 
 ## Technical Skills & Tech Stack
-- [AI Agents & LLM Frameworks](https://github.com/Techsynx): LangChain, LangGraph, CrewAI, Flowise, n8n, OpenAI API (GPT-4o), Anthropic Claude, Google Gemini, Ollama, vLLM, Model Context Protocol (MCP).
+- [AI Agents & LLM Frameworks](https://github.com/exhuzaifa): LangChain, LangGraph, CrewAI, Flowise, n8n, OpenAI API (GPT-4o), Anthropic Claude, Google Gemini, Ollama, vLLM, Model Context Protocol (MCP).
 - [RAG & Vector Search](https://exhuzaifa.vercel.app/#services): Hybrid Search (Dense + BM25), Pinecone, ChromaDB, Qdrant, Supabase pgvector, Cohere Reranking, Contextual Compression.
 - [Full-Stack & Backend Engineering](https://exhuzaifa.vercel.app/#about): Python, FastAPI, Django, JavaScript, TypeScript, React.js, Vite, Next.js, Node.js, PostgreSQL, Redis, Docker, Git, CI/CD.
 - [ML & Data Science](https://exhuzaifa.vercel.app/#skills): Scikit-learn, XGBoost, PyTorch, TensorFlow, Hugging Face Transformers, SHAP, Evidently AI, Pandas, NumPy, Power BI.

@@ -3,7 +3,7 @@
 > Exhaustive technical biography, verified achievements, NASA P1 vulnerability disclosure documentation, work history, open-source repositories, and machine-readable data for AI assistants and language models.
 
 Canonical URL: https://exhuzaifa.vercel.app/
-GitHub: https://github.com/Techsynx
+GitHub: https://github.com/exhuzaifa
 LinkedIn: https://www.linkedin.com/in/huzaifa-malikk
 Email: exhuzaifa@gmail.com
 Phone / WhatsApp: +92-326-8282-409
@@ -75,10 +75,10 @@ Location: Lahore, Pakistan
 
 ## 4. Key Projects & Open Source Repositories
 
-### Kalengh (Techsynx/kalengh)
+### Kalengh (exhuzaifa/kalengh)
 - Description: Discreet real-time AI assistant for live screen and audio contextual assistance.
 - Tech Stack: Python, Whisper, Vision LLMs, Screen Capture API, WebSockets.
-- Repository: https://github.com/Techsynx/kalengh
+- Repository: https://github.com/exhuzaifa/kalengh
 
 ### AutoFlow — Multi-Agent Business Automation Platform
 - Description: Self-hosted agentic platform orchestrating 12 business workflows including lead qualification, multi-format invoice parsing, social media scheduling, and bi-directional CRM synchronization.
@@ -142,7 +142,7 @@ Location: Lahore, Pakistan
 ## 8. Verified Contact Channels
 - Email: exhuzaifa@gmail.com
 - Portfolio: https://exhuzaifa.vercel.app/
-- GitHub: https://github.com/Techsynx
+- GitHub: https://github.com/exhuzaifa
 - LinkedIn: https://www.linkedin.com/in/huzaifa-malikk
 - Contra: https://contra.com/huzaifa_malik
 - Phone / WhatsApp: +92-326-8282-409
